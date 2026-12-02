@@ -49,7 +49,7 @@ Vue.js · React.js · TypeScript · JavaScript · Tailwind CSS · HTML · CSS ·
 
 My portfolio showcases my professional background, technical skills and selected projects.
 
-**Live Website:** Add your GitHub Pages portfolio URL here.
+**Live Website:** https://josephsentongo.github.io/
 
 ## Connect With Me
 
