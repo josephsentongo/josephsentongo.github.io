@@ -1,62 +1,62 @@
-# Joseph Ssentongo
+# Hi, I'm Joseph Ssentongo 👋
+
 ### Software Engineer | Frontend Developer
 
-Welcome to my personal portfolio repository!
+I'm a Software Engineer passionate about building responsive web applications, developing modern user interfaces and creating practical digital solutions.
 
-I am a Software Engineer focused on building responsive, accessible and user-friendly web applications. I enjoy turning ideas into practical digital experiences through clean code, modern technologies and thoughtful interface design.
+I enjoy solving problems, learning new technologies and turning ideas into reliable software experiences.
 
-## About Me
+##  Technical Skills
 
-I have experience developing web applications, building frontend interfaces and integrating applications with REST APIs.
+**Frontend Development**
+- JavaScript
+- TypeScript
+- Vue.js
+- React.js
+- HTML5
+- CSS3
+- Tailwind CSS
 
-I enjoy solving problems, learning new technologies and working on products that make a difference.
+**Backend Development**
+- PHP
+- Golang
 
-## Technical Skills
+**Tools & Testing**
+- Git
+- GitHub
+- Vite
+- Jest
+- Cypress
 
-- **Frontend:** Vue.js, React.js, JavaScript, TypeScript, HTML5, CSS3
-- **Styling:** Tailwind CSS
-- **Backend:** PHP, Golang
-- **Tools:** Git, GitHub, Vite
-- **Integration:** REST APIs
+**Other Areas**
+- REST API Integration
+- Responsive Web Design
+- Reusable UI Components
+- Web Application Development
 
-## Selected Projects
+## 🚀 Featured Work
 
-The following are live platforms I have contributed to professionally:
+I have contributed to the development of professional digital platforms, including:
 
-| Project | Description | Link |
-|---|---|---|
-| ePosta | Digital services platform | [Visit Website](https://client.eposta.ug) |
-| MTIC eServices | Online government services | [Visit Website](https://eservices.mtic.go.ug/) |
-| IFAS | Foreign affairs information system | [Visit Website](https://ifas.mofa.go.ug/) |
-| URSB eRegistry | Online business registry platform | [Visit Website](https://eregistry.ursb.go.ug/) |
+- [ePosta Uganda](https://client.eposta.ug/)
+- [MTIC eServices](https://eservices.mtic.go.ug/)
+- [MOFA IFAS](https://ifas.mofa.go.ug/)
+- [URSB eRegistry](https://eregistry.ursb.go.ug/)
 
-*These are examples of professional project contributions, not claims of individual ownership.*
+These are professional project contributions, not claims of individual ownership.
 
-## What I Do
+##  Professional Background
 
-- Build responsive web applications.
-- Develop reusable frontend components.
-- Integrate REST APIs.
-- Create clean and user-friendly interfaces.
-- Debug, test and improve application performance.
-- Collaborate on software development projects.
+- Software Engineer at GovNet Services.
+- Independent freelance software development.
+- Experience with frontend development, API integration and responsive web applications.
 
-## Technologies
+##  Find Me Online
 
-Vue.js · React.js · TypeScript · JavaScript · Tailwind CSS · HTML · CSS · PHP · Golang
-
-## Portfolio
-
-My portfolio showcases my professional background, technical skills and selected projects.
-
-**Live Website:** https://josephsentongo.github.io/
-
-## Connect With Me
-
+- **Portfolio:** https://josephsentongo.github.io/joseph-ssentongo.github.io/
 - **LinkedIn:** https://www.linkedin.com/in/joseph-ssentongo-a67526434
-- **GitHub:** https://github.com/josephsentongo
 - **Email:** josephsentongo0@gmail.com
 
 ---
 
-© 2026 Joseph Ssentongo. All rights reserved.
+ Always learning, building and improving.
