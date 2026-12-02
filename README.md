@@ -1,4 +1,4 @@
-# Hi, I'm Joseph Ssentongo 👋
+# Hi, I'm Joseph Ssentongo 
 
 ### Software Engineer | Frontend Developer
 
@@ -34,7 +34,7 @@ I enjoy solving problems, learning new technologies and turning ideas into relia
 - Reusable UI Components
 - Web Application Development
 
-## 🚀 Featured Work
+##  Featured Work
 
 I have contributed to the development of professional digital platforms, including:
 
@@ -53,7 +53,7 @@ These are professional project contributions, not claims of individual ownership
 
 ##  Find Me Online
 
-- **Portfolio:** https://josephsentongo.github.io/joseph-ssentongo.github.io/
+- **Portfolio:** https://josephsentongo.github.io/
 - **LinkedIn:** https://www.linkedin.com/in/joseph-ssentongo-a67526434
 - **Email:** josephsentongo0@gmail.com
 
